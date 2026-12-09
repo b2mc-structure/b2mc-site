@@ -223,6 +223,37 @@
           <h2 id="neuf" class="section-title">Neuf</h2>
 
           <div class="project-card">
+            <h3 class="project-title">Espace Jeunesse</h3>
+            <p class="project-address"><i>1 rue Maryse-Bastié, Vélizy-Villacoublay (78140), France</i></p>
+            <div class="project-photos">
+              <figure>
+                <img src="images/IMG_2697.jpeg" alt="Espace Jeunesse de Vélizy-Villacoublay : sous-face du porte-à-faux de 5 m en béton armé" loading="lazy" width="1600" height="1200">
+                <figcaption>Porte-à-faux de 5 m</figcaption>
+              </figure>
+              <figure>
+                <img src="images/IMG_2695.jpeg" alt="Espace Jeunesse de Vélizy-Villacoublay : escalier hélicoïdal monumental en béton armé" loading="lazy" width="1200" height="1600">
+                <figcaption>Escalier monumental hélicoïdal</figcaption>
+              </figure>
+            </div>
+            <div class="project-details">
+              <h4>Mission :</h4>
+              <ul>
+                <li>Études d'exécution structure :</li>
+                <ul>
+                  <li>Porte-à-faux de 5 m sans appui à son extrémité : dimensionnement des éléments porteurs, maîtrise des efforts de flexion et des déformations, conception des ancrages et des appuis</li>
+                  <li>Escalier monumental hélicoïdal en béton armé, élément structurant de l'espace central</li>
+                  <li>Bâtiment sur 3 niveaux avec terrasses à chaque étage, toit accessible et amphithéâtre extérieur</li>
+                </ul>
+              </ul>
+              <p><strong>Architecte :</strong> Jean-Pierre Lott</p>
+              <p><strong>Surface :</strong> 1200 m²</p>
+              <p><strong>Caractéristiques techniques :</strong> Porte-à-faux de 5 m, escalier monumental, près de 800 m² de toitures végétalisées</p>
+              <p><strong>Livraison :</strong> 2027 (en cours)</p>
+            </div>
+          </div>
+
+
+          <div class="project-card">
             <h3 class="project-title">COGEDIM</h3>
             <p class="project-address"><i>Juvisy-sur-Orge (91260), France</i></p>
             <div class="project-details">
@@ -473,6 +504,41 @@
 
     .project-details p {
       margin-bottom: 5px;
+    }
+
+    .project-photos {
+      display: grid;
+      grid-template-columns: 4fr 3fr;
+      gap: 12px;
+      margin: 10px 0 15px;
+    }
+
+    .project-photos figure {
+      margin: 0;
+    }
+
+    .project-photos img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+    }
+
+    .project-photos figcaption {
+      font-size: 13px;
+      color: #6c757d;
+      margin-top: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .project-photos {
+        grid-template-columns: 1fr;
+      }
+
+      .project-photos img {
+        height: 240px;
+      }
     }
   </style>
 
